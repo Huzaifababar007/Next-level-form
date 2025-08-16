@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Next Level Form</title>
+    <link rel="stylesheet" href="next.level.form.1.4.css" />
+  </head>
+  <body>
+    <form id="myForm">
+      <h2>Next Level Form</h2>
+      <label for="firstname">First name:<span class="required">*</span></label
+      ><br />
+      <input
+        type="text"
+        id="firstname"
+        name="firstname"
+        placeholder="Enter your First name"
+      /><br />
+      <label for="lastname">Last name:<span class="required">*</span></label
+      ><br />
+      <input
+        type="text"
+        id="lastname"
+        name="lastname"
+        placeholder="Enter your Last name"
+      /><br />
+      <label for="age">Age:<span class="required">*</span></label
+      ><br />
+      <input
+        type="number"
+        id="age"
+        name="age"
+        placeholder="Enter your Age"
+      /><br />
+
+      <p><strong>Choose your favourite game</strong></p>
+
+      <input type="radio" id="Basketball" name="game" />
+      <label for="Basketball" id="Basketball">Basketball</label><br />
+      <input type="radio" id="Cricket" name="game" />
+      <label for="Cricket" id="Cricket">Cricket</label><br />
+      <input type="radio" id="Hockey" name="game" />
+      <label for="Hockey" id="Hockey">Hockey</label><br />
+      <input type="radio" id="Soccer" name="game" />
+      <label for="Soccer" id="Soccer">Soccer</label><br />
+
+      <p><strong>Choose your Hobbies</strong></p>
+
+      <div class="hobby-options">
+        <label class="hobby-button">
+          <input type="checkbox" name="hobby" value="Reading" hidden />
+          <img src="reading.png" alt="Reading" />
+          <span>Reading</span>
+        </label>
+
+        <label class="hobby-button">
+          <input type="checkbox" name="hobby" value="Gardening" hidden />
+          <img src="gardening.png" alt="Gardening" />
+          <span>Gardening</span>
+        </label>
+
+        <label class="hobby-button">
+          <input type="checkbox" name="hobby" value="Painting" hidden />
+          <img src="painting.png" alt="Painting" />
+          <span>Painting</span>
+        </label>
+      </div>
+
+      <p><strong>Choose your day of availability</strong></p>
+
+      <label for="days">Choose a day:</label>
+      <select id="days" name="days">
+        <option value="Monday">Monday</option>
+        <option value="Tuesday">Tuesday</option>
+        <option value="Wednesday">Wednesday</option>
+        <option value="Thurday">Thurday</option>
+        <option value="Friday">Friday</option>
+        <option value="Saturday">Saturday</option>
+        <option value="Sunday">Sunday</option></select
+      ><br /><br />
+
+      <div id="timeSlots" style="display: none; margin-top: 15px">
+        <label for="slot">Select a time slot:</label>
+        <select id="slot" name="slot">
+          <option value="">-- Select Time Slot --</option>
+          <option value="morning">Morning (9 AM - 12 PM)</option>
+          <option value="afternoon">Afternoon (1 PM - 4 PM)</option>
+          <option value="evening">Evening (5 PM - 8 PM)</option>
+        </select>
+      </div>
+      <label for="email"
+        ><strong
+          >Enter your email:<span class="required">*</span></strong
+        ></label
+      ><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="e.g., john.doe@example.com"
+      /><br /><br />
+      <label for="phone"
+        ><strong>Phone Number:<span class="required">*</span></strong></label
+      ><br />
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="e.g., +1234567890"
+        pattern="[+]{0,1}[0-9]{10,15}"
+        required
+      /><br /><br />
+      <button type="submit">Submit</button>
+    </form>
+    <div id="summaryPopup" style="display: none">
+      <div id="summaryContent"></div>
+      <br />
+      <button id="editBtn">Edit</button>
+      <button id="confirmBtn">Confirm</button>
+    </div>
+
+    <script src="next.level.form.1.4.js"></script>
+  </body>
+</html>
